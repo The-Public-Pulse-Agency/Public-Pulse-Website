@@ -30,7 +30,7 @@
     "react-leaflet": "^5.0.0",
     "resend": "^6.12.3",
     "sst": "^3.19.3",
-    "undici": "^8.4.1",
+    "undici": "^8.9.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
